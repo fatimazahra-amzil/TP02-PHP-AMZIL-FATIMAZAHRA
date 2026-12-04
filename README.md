@@ -21,3 +21,11 @@ TP 02 PHP — Programmation Web 2 — 2026/2027
 9. Tableaux associatifs et foreach
 10. Formulaires GET et POST
 
+## Exercice 2
+
+Les variables $note et $Note sont différentes, car PHP distingue les majuscules des minuscules dans les noms de variables.
+
+Les noms valides sont : $a, $_a, $a_a, $AAA et $a1.
+
+Les noms $a! et $1a sont invalides. Le nom $a! contient le caractère !, qui n'est pas autorisé dans un nom de variable. Le nom $1a commence par un chiffre, alors qu'un nom de variable doit commencer par une lettre ou un tiret du bas.
+
