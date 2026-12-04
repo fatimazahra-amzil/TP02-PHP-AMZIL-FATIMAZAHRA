@@ -29,3 +29,9 @@ Les noms valides sont : $a, $_a, $a_a, $AAA et $a1.
 
 Les noms $a! et $1a sont invalides. Le nom $a! contient le caractère !, qui n'est pas autorisé dans un nom de variable. Le nom $1a commence par un chiffre, alors qu'un nom de variable doit commencer par une lettre ou un tiret du bas.
 
+## Exercice 4
+
+Avec echo, la valeur false ne montre rien à l'écran, car elle représente une valeur vide ou absente.
+
+Avec var_dump(), la valeur est affichée comme bool(false). var_dump() indique aussi le type de la donnée, ce qui est plus précis pour les tests.
+
