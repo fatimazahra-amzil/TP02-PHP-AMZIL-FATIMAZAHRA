@@ -35,3 +35,11 @@ Avec echo, la valeur false ne montre rien à l'écran, car elle représente une 
 
 Avec var_dump(), la valeur est affichée comme bool(false). var_dump() indique aussi le type de la donnée, ce qui est plus précis pour les tests.
 
+## Exercice 10
+
+Avec la méthode GET, les valeurs saisies apparaissent dans l'adresse du navigateur après le symbole ?. Chaque valeur est reliée à son nom, par exemple nom=Amzil&prenom=Fatima&groupe=G3.
+
+Avec la méthode POST, les valeurs ne sont pas visibles dans l'adresse du navigateur. Elles sont envoyées dans le corps de la requête.
+
+Les deux traitements utilisent isset() pour vérifier les champs. Ils utilisent trim() pour reconnaître les valeurs composées uniquement d'espaces. Ils utilisent htmlspecialchars() avant d'afficher les données saisies.
+
