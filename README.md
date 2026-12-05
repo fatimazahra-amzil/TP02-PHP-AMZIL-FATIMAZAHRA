@@ -35,6 +35,18 @@ Avec echo, la valeur false ne montre rien à l'écran, car elle représente une 
 
 Avec var_dump(), la valeur est affichée comme bool(false). var_dump() indique aussi le type de la donnée, ce qui est plus précis pour les tests.
 
+## Exercice 5
+
+| Moyenne | Message |
+|---|---|
+| -1 | Note invalide |
+| 9 | Non validé |
+| 10 | Passable |
+| 12 | Assez bien |
+| 14 | Bien |
+| 16 | Très bien |
+| 21 | Note invalide |
+
 ## Exercice 10
 
 Avec la méthode GET, les valeurs saisies apparaissent dans l'adresse du navigateur après le symbole ?. Chaque valeur est reliée à son nom, par exemple nom=Amzil&prenom=Fatima&groupe=G3.
